@@ -11,7 +11,10 @@
 
 # Linguagens e ferramentas
 <div align="left"> 
-  <img src="https://skillicons.dev/icons?i=py,pycharm,mysql&perline=5" />
+  <div style="display: inline_block">
+  <img align="center" alt="Kelvin-Python" height="45" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
+  <img align="center" alt="Kelvin-Python" height="45" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pycharm/pycharm-original.svg">
+  <img align="center" alt="Kelvin-Python" height="45" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" />
 
 # colaboradores
 
