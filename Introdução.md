@@ -3,8 +3,8 @@
 
 # Indice
 
-- [Documentação]()
-- [Pré-requisitos do sistema]()
+- [Documentação](https://docs.google.com/document/d/1wZ0gcwGc6YgmBQ7BoISFwbCvXxveu12rSf7RH4fvos0/edit?tab=t.0)
+- [Instalador de bibliotecas necessárias](https://github.com/KerubinSM5/PC_Visitantes/blob/main/pip-install.bat)
 - [Tutoriais]()
 - [Acompanhamento de Projeto]()
 - [Historia de usuário]()
